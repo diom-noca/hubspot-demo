@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/hubspot-demo/
 one_liner: A prompt builds a public page with three fictional HubSpot contacts, and a download when a lifecycle stage changes.
 product: HubSpot Integration
 product_url: https://noca.ai/integrations/hubspot/
-demo_url:
+demo_url: https://app.noca.ai/s/v91QxGw
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=hubspot-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=hubspot-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the contact page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live page linked in this repo. It shows the fictional HubSpot contacts and does not connect to a live account.
   - q: Does this demo connect to a live HubSpot account?
     a: No. It uses three fictional contacts so the demo does not need a paid HubSpot sandbox. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a lifecycle stage changes?

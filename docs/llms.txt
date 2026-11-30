@@ -2,6 +2,7 @@
 
 A prompt builds a public page with three fictional HubSpot contacts, and a download when a lifecycle stage changes.
 
+Live demo: https://app.noca.ai/s/v91QxGw
 Product: https://noca.ai/integrations/hubspot/
 Source: https://github.com/diom-noca/hubspot-demo
 Organization: https://noca.ai/llms.txt

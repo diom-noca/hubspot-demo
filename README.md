@@ -6,7 +6,7 @@ The [HubSpot Integration](https://noca.ai/integrations/hubspot/) connects Noca t
 
 The list has three fictional contacts: Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Each has a lifecycle stage. Changing a lifecycle stage downloads an updated record. It does not sign in to a live HubSpot account.
 
-There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
+Open the live page at https://app.noca.ai/s/v91QxGw.
 
 ## Flow
 
@@ -18,9 +18,9 @@ flowchart LR
 
 ## Quick start
 
-1. Read the prompt below.
-2. Paste it into Noca and publish the page.
-3. Change one lifecycle stage and download the record.
+1. Open the live demo: https://app.noca.ai/s/v91QxGw
+2. Change one lifecycle stage and download the record.
+3. To rebuild it, paste the prompt below into Noca.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=hubspot-demo).
 
 ## The exact prompt
@@ -31,13 +31,13 @@ Create a public page that shows a sample HubSpot contact list. Prefill three fic
 
 ## How it works
 
-The prompt asks for the contact list, not a live connection. Noca builds the page from the fictional records. This repository stores the prompt and the product links. It does not call the HubSpot API. A real HubSpot connection can replace the sample contacts after the page works. When you publish the view URL, that link becomes the live demo.
+The prompt asks for the contact list, not a live connection. Noca builds the page from the fictional records. This repository stores the prompt and the product links. It does not call the HubSpot API. A real HubSpot connection can replace the sample contacts after the page works. The published view link above is the live demo.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the contact page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+Open the live page linked in this repo. It shows the fictional HubSpot contacts and does not connect to a live account.
 
 ### Does this demo connect to a live HubSpot account?
 
