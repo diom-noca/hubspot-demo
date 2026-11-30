@@ -1,4 +1,4 @@
-# Show a sample HubSpot contact list
+# HubSpot: update a contact stage and download the record
 
 A prompt builds a public page with three fictional HubSpot contacts, and a download when a lifecycle stage changes.
 

@@ -1,4 +1,4 @@
-# Show a sample HubSpot contact list
+# HubSpot: update a contact stage and download the record
 
 The [HubSpot Integration](https://noca.ai/integrations/hubspot/) connects Noca to HubSpot records and workflows. This demo is a public page with a fictional contact list. The same connection can be used from Claude or ChatGPT through the [HubSpot MCP Server](https://noca.ai/mcp/hubspot/).
 

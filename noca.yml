@@ -1,5 +1,5 @@
 repo: hubspot-demo
-title: Show a sample HubSpot contact list
+title: HubSpot: update a contact stage and download the record
 github: https://github.com/diom-noca/hubspot-demo
 pages: https://diom-noca.github.io/hubspot-demo/
 one_liner: A prompt builds a public page with three fictional HubSpot contacts, and a download when a lifecycle stage changes.
