@@ -1,0 +1,50 @@
+repo: hubspot-demo
+title: Show a sample HubSpot contact list
+github: https://github.com/diom-noca/hubspot-demo
+pages: https://diom-noca.github.io/hubspot-demo/
+one_liner: A prompt builds a public page with three fictional HubSpot contacts, and a download when a lifecycle stage changes.
+product: HubSpot Integration
+product_url: https://noca.ai/integrations/hubspot/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=hubspot-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=hubspot-demo
+sample_href:
+topics:
+  - hubspot
+  - crm
+  - integration
+  - no-code
+  - workflow-automation
+related:
+  products:
+    - name: HubSpot Integration
+      url: https://noca.ai/integrations/hubspot/
+    - name: HubSpot MCP Server
+      url: https://noca.ai/mcp/hubspot/
+    - name: Integration Platform
+      url: https://noca.ai/integration-automation/
+    - name: Noca Flows (Prompt to Flow)
+      url: https://noca.ai/prompt-to-flow/
+  solution:
+    name: Customer onboarding automation
+    url: https://noca.ai/solutions/customer-onboarding/
+  customer:
+    name: All customer stories
+    url: https://noca.ai/customers/
+  comparison:
+    name: Noca vs Zapier
+    url: https://noca.ai/compare/noca-vs-zapier/
+faqs:
+  - q: Where is the live demo?
+    a: A public view URL is added here after the contact page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+  - q: Does this demo connect to a live HubSpot account?
+    a: No. It uses three fictional contacts so the demo does not need a paid HubSpot sandbox. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
+  - q: What should happen when a lifecycle stage changes?
+    a: The page should download an updated contact record. A dialog with only Done is not enough for this demo.
+  - q: Can I run HubSpot actions from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server HubSpot tools, once a real connection exists. Do not paste a workspace URL or a HubSpot token into this repo.
+  - q: Why is there no HubSpot API script?
+    a: A local script would not show the Noca HubSpot integration. The published page is the demo. A live account can replace the sample contacts later.
+  - q: How is this different from the Salesforce demo?
+    a: The Salesforce demo shows opportunities and stages. This demo shows HubSpot contacts and lifecycle stages, using fictional data.

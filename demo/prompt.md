@@ -1,0 +1,1 @@
+Create a public page that shows a sample HubSpot contact list. Prefill three fictional contacts: Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a lifecycle stage. Changing a lifecycle stage downloads an updated record. Do not connect a live HubSpot account. No login.
